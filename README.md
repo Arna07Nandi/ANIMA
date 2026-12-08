@@ -1,6 +1,9 @@
 # ANIMA v1.6.1 — AI Intelligence & Safety Systems
 
+
 **Local-first bitemporal memory, secret scrubbing, and deterministic safeguards for AI agents and engineering teams. Zero external dependencies. Pure Python 3 standard library.**
+[[https://zenodo.org/badge/DOI/10.5281/zenodo.24977540.svg]](https://doi.org/10.5281/zenodo.24977540)
+[[https://github.com/Arna07Nandi/ANIMA/actions/workflows/ci-test.yml/badge.svg]](https://github.com/Arna07Nandi/ANIMA/actions/workflows/ci-test.yml)
 
 ANIMA sits inside your developer and AI agent workflows to:
 1. **Scrub secrets first** — Redacts multi-line PEM private keys, Stripe (`sk_live_`), OpenAI (`sk-proj-`), Anthropic (`sk-ant-`), GCP (`AIza`), AWS (`AKIA`), GitHub PATs, JWTs, DB URLs, emails, and SSNs *before* rule evaluation or reporting.
