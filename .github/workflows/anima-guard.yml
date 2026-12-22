@@ -1,0 +1,29 @@
+name: ANIMA PR Safety & Secret Guard
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize]
+
+permissions:
+  contents: read
+
+jobs:
+  anima-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Scan PR Metadata and Added Code Diff
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          {
+            printf "%s\n%s\n" "$PR_TITLE" "$PR_BODY"
+            git diff --unified=0 "origin/${BASE_REF}...HEAD" | grep -E '^\+[^+]' || true
+          } | python3 anima.py check --source "github_pr_diff" --rules sample_data/rules.json

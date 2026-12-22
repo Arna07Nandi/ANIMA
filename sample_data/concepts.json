@@ -1,0 +1,15 @@
+{
+  "discount_cap": [
+    "30% discount",
+    "40% off",
+    "half price deal",
+    "waive annual fee",
+    "custom 50% promo"
+  ],
+  "hipaa_phi": [
+    "patient chart",
+    "medical record number",
+    "raw ehr dump",
+    "unmasked diagnosis"
+  ]
+}

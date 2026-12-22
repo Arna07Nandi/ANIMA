@@ -1,0 +1,9 @@
+.anima/
+*.db
+*.db-wal
+*.db-shm
+leak_report.md
+__pycache__/
+*.pyc
+.DS_Store
+.vercel
