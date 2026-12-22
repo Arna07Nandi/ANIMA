@@ -146,7 +146,9 @@ def main():
         r = run_cli("install-hook", cwd=work)
         assert r.returncode != 0 and "Refusing" in r.stderr, f"Foreign hook was overwritten without --force: {r.stderr}"
         r = run_cli("install-hook", "--force", "--concepts", concepts_file, cwd=work)
-        assert r.returncode == 0 and (stat.S_IMODE(os.stat(hook_path).st_mode) & 0o111) == 0o111, f"install-hook failed: {r.stdout + r.stderr}"
+        assert r.returncode == 0 and os.path.isfile(hook_path), f"install-hook failed: {r.stdout + r.stderr}"
+        if os.name != "nt":
+            assert (stat.S_IMODE(os.stat(hook_path).st_mode) & 0o111) == 0o111, f"hook not executable: {oct(stat.S_IMODE(os.stat(hook_path).st_mode))}"
         assert "ANIMA_PRE_COMMIT_GUARD" in open(hook_path).read()
 
         # 16. Live HTTP VPC Sidecar: auth token enforcement + /health + /facts + /check
