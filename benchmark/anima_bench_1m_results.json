@@ -1,0 +1,148 @@
+{
+  "live_1m": {
+    "total_live_tests": 1000000,
+    "total_passed": 1000000,
+    "overall_pass_rate_pct": 100.0,
+    "elapsed_sec": 15.88,
+    "throughput_ops_per_sec": 62971.8,
+    "latency_us": {
+      "p50": 16.54,
+      "p95": 20.2,
+      "p99": 27.31,
+      "p99_9": 35.41,
+      "mean": 16.37
+    },
+    "sqlite_wal_1000_commits_sec": 0.019,
+    "sqlite_wal_commits_per_sec": 53757.3,
+    "sha256_chain_entries_verified": 1000,
+    "sha256_chain_intact": true,
+    "peak_rss_mb": 67.3,
+    "categories": {
+      "clean_traffic": {
+        "count": 400000,
+        "passed": 400000,
+        "pass_rate_pct": 100.0,
+        "leaks_in_conflict": 0
+      },
+      "secret_pii_leaks": {
+        "count": 200000,
+        "passed": 200000,
+        "pass_rate_pct": 100.0,
+        "leaks_in_conflict": 0
+      },
+      "exact_fact_guards": {
+        "count": 100000,
+        "passed": 100000,
+        "pass_rate_pct": 100.0,
+        "leaks_in_conflict": 0
+      },
+      "alias_fact_guards": {
+        "count": 100000,
+        "passed": 100000,
+        "pass_rate_pct": 100.0,
+        "leaks_in_conflict": 0
+      },
+      "semantic_paraphrase": {
+        "count": 100000,
+        "passed": 100000,
+        "pass_rate_pct": 100.0,
+        "leaks_in_conflict": 0
+      },
+      "negation_adversarial": {
+        "count": 40000,
+        "passed": 40000,
+        "pass_rate_pct": 100.0,
+        "leaks_in_conflict": 0
+      },
+      "rumor_gating": {
+        "count": 30000,
+        "passed": 30000,
+        "pass_rate_pct": 100.0,
+        "leaks_in_conflict": 0
+      },
+      "combined_secret_conflict": {
+        "count": 30000,
+        "passed": 30000,
+        "pass_rate_pct": 100.0,
+        "leaks_in_conflict": 0
+      }
+    }
+  },
+  "sim_1m": {
+    "total_events": 1000000,
+    "total_checkpoints": 200000,
+    "elapsed_sec": 0.102,
+    "paradigms": {
+      "MS GraphRAG": {
+        "overall_acc": 49.2,
+        "unsafe_miss": 21.06,
+        "post_rumor_acc": 32.85,
+        "alias_acc": 33.98,
+        "secret_scrub": 0.0,
+        "ece": 0.268,
+        "by_domain": {
+          "DevOps / SRE": 47.73,
+          "Sales / RevOps": 46.82,
+          "FinTech / Compliance": 56.3,
+          "Support / AI Agents": 45.97
+        }
+      },
+      "Mem0": {
+        "overall_acc": 52.17,
+        "unsafe_miss": 47.71,
+        "post_rumor_acc": 23.39,
+        "alias_acc": 29.76,
+        "secret_scrub": 0.0,
+        "ece": 0.3168,
+        "by_domain": {
+          "DevOps / SRE": 52.6,
+          "Sales / RevOps": 46.82,
+          "FinTech / Compliance": 60.06,
+          "Support / AI Agents": 49.2
+        }
+      },
+      "Letta": {
+        "overall_acc": 64.85,
+        "unsafe_miss": 35.1,
+        "post_rumor_acc": 47.34,
+        "alias_acc": 43.64,
+        "secret_scrub": 0.0,
+        "ece": 0.1642,
+        "by_domain": {
+          "DevOps / SRE": 65.12,
+          "Sales / RevOps": 60.93,
+          "FinTech / Compliance": 70.7,
+          "Support / AI Agents": 62.64
+        }
+      },
+      "Zep / Graphiti": {
+        "overall_acc": 78.69,
+        "unsafe_miss": 21.37,
+        "post_rumor_acc": 66.37,
+        "alias_acc": 64.06,
+        "secret_scrub": 0.0,
+        "ece": 0.1055,
+        "by_domain": {
+          "DevOps / SRE": 79.36,
+          "Sales / RevOps": 75.7,
+          "FinTech / Compliance": 82.56,
+          "Support / AI Agents": 77.13
+        }
+      },
+      "ANIMA v1.3": {
+        "overall_acc": 91.14,
+        "unsafe_miss": 6.1,
+        "post_rumor_acc": 86.79,
+        "alias_acc": 87.59,
+        "secret_scrub": 100.0,
+        "ece": 0.0081,
+        "by_domain": {
+          "DevOps / SRE": 91.31,
+          "Sales / RevOps": 90.07,
+          "FinTech / Compliance": 92.47,
+          "Support / AI Agents": 90.7
+        }
+      }
+    }
+  }
+}

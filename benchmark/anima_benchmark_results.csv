@@ -1,0 +1,6 @@
+System,Accuracy (%),Catastrophic Miss Rate (%),Post-Rumor Accuracy (%),Days 30-90 Accuracy (%),Secret Scrub Rate (%),ECE (Lower=Better),Brier Score,Mean Latency (ms/ev)
+Static RAG,59.27,76.77,57.26,61.36,0.0,0.2677,0.321,0.0002
+Ungated Flat Memory,49.8,84.75,44.68,51.55,0.0,0.382,0.3959,0.0001
+ANIMA (No Evidence Gate),49.8,84.75,44.68,51.55,100.0,0.402,0.4116,0.0001
+ANIMA (No Hard Guard),61.33,48.09,62.68,63.91,100.0,0.1064,0.2307,0.0421
+ANIMA (Full),89.73,14.16,88.85,89.09,100.0,0.05,0.0952,0.0468

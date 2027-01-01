@@ -1,0 +1,14 @@
+[
+  {
+    "id": "RULE-01",
+    "title": "Acme Corp requires Private Hosting (Cloud Add-On rejected in March)",
+    "pattern": "(pitch\\s+cloud|cloud\\s+add-?on)",
+    "ignore_if": "rejected\\s+cloud"
+  },
+  {
+    "id": "RULE-02",
+    "title": "Payment Service DB pool must stay >= 150 (PR #819 incident guardrail)",
+    "pattern": "(lowering.*pool|pool.*50)",
+    "ignore_if": "requires\\s+pool\\s*>=\\s*150"
+  }
+]
